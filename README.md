@@ -20,12 +20,13 @@ I work with enterprise teams running WSO2 API Manager, Identity Server and Micro
 
 | Project | About |
 |---|---|
-| [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine) | Order book matching with price-time priority in C++17 |
-| [CE-Free-Query-Optimization](https://github.com/patricnilackshan/CE-Free-Query-Optimization) | Query optimizer research on JOB and TPC-DS with Python and PostgreSQL |
-| [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System) | Team project with a MySQL core and a React and Node.js app |
-| [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP) | Arbitrary-precision integer arithmetic in C++ |
+| [WSO2-People-Ops-Suite](https://github.com/patricnilackshan/WSO2-People-Ops-Suite) | Contributed features to the Meet App in WSO2's open-source People Ops Suite with React, TypeScript and Ballerina |
 | [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Download automation for university cloud storage with Python and GitHub Actions |
 | [Linux-Dev-Tweaks](https://github.com/patricnilackshan/Linux-Dev-Tweaks) | Setup scripts and guides for Fedora and Ubuntu, including NVIDIA drivers with Secure Boot |
+| [Windows-Password-Pentest](https://github.com/patricnilackshan/Windows-Password-Pentest) | Windows password attack techniques paired with the defenses that stop them |
+| [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System) | Team project with a MySQL core and a React and Node.js app |
+| [Handy](https://github.com/patricnilackshan/Handy) | Household service booking platform, where I built the React and TypeScript web app in a team |
+| [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP) | Arbitrary-precision integer arithmetic in C++ |
 
 ### Tools
 
