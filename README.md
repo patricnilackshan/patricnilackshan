@@ -18,7 +18,7 @@ Software engineer with a security mindset. I help enterprises run API management
 ## About Me
 
 - **Customer Success Engineer at WSO2.** I troubleshoot and resolve production issues for enterprise customers running WSO2 API Manager, Identity Server and Micro Integrator, from root-cause analysis to patches and version migrations.
-- **Security-focused engineer.** Cybersecurity stream at the University of Moratuwa (Dean's List), CVE remediation at H2O.ai, CTF finalist, and research on privacy-preserving biometrics.
+- **Security-focused engineer.** Cybersecurity stream at the University of Moratuwa (Dean's List), CVE remediation at H2O.ai, CTF finalist, and award-winning research on privacy-preserving biometrics.
 - **I like ownership:** questioning designs, weighing long-term relevance, and building for security and sustainability. I enjoy automation, API integration and open source.
 
 ## Experience
@@ -43,10 +43,11 @@ Software engineer with a security mindset. I help enterprises run API management
 | [**Nanoprocessor-VHDL**](https://github.com/patricnilackshan/Nanoprocessor-VHDL) | 4-bit processor (adder/subtractor, register bank, program counter, ROM, instruction decoder) with testbenches, built for a Basys 3 FPGA | VHDL, Vivado |
 | [**Linux-Dev-Tweaks**](https://github.com/patricnilackshan/Linux-Dev-Tweaks) | Fedora and Ubuntu developer tooling, including signed NVIDIA drivers with Secure Boot | Shell, Python |
 
-**Research (in progress):** *EyeKnowYouTooSecurely*, a privacy-preserving eye-movement biometric authentication system that uses adversarial training to suppress demographic leakage from embeddings (PyTorch).
+**Research:** *EyeKnowYouTooSecurely*, a privacy-preserving eye-movement biometric authentication system that uses adversarial training to suppress demographic leakage from embeddings (PyTorch). 🏆 **Winner, SLAAI Best Undergraduate AI Project Award 2026.**
 
 ## Achievements
 
+- 🏆 **SLAAI Best Undergraduate AI Project Award 2026**, for *EyeKnowYouTooSecurely* (privacy-preserving biometric authentication)
 - 🎓 **Dean's List**, Semester 6, University of Moratuwa
 - 🥉 **SLIIT Bashaway 2025**, 2nd Runner-Up
 - 🚩 **CodeQuest: Vault Edition** (CTF hackathon), Finalist
