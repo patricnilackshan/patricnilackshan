@@ -38,6 +38,7 @@ I help enterprises run API management and identity platforms in production, and 
 | [Banking-DBMS-System](https://github.com/patricnilackshan/Banking-DBMS-System) | Full-stack banking system with a normalized relational schema | React, Node.js, MySQL |
 | [WSO2 People Ops Suite: Meet App](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) | 17 merged PRs: Google Meet scheduling app for WSO2 (open source) | React, TypeScript, Ballerina |
 | [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Notebook toolkit to pull torrents, YouTube, M3U8 and direct links into cloud storage | Python, Jupyter |
+| [whatsapp-device-activity-tracker](https://github.com/patricnilackshan/whatsapp-device-activity-tracker) | Extended fork of an RTT side-channel research PoC: fixed multi-device counting and wrote a protocol deep-dive | TypeScript, Node.js |
 | [OWASP-JuiceShop-Reports](https://github.com/patricnilackshan/OWASP-JuiceShop-Reports) | Web application penetration-testing reports and findings | Security |
 | [Nano-Processor-Design](https://github.com/patricnilackshan/Nano-Processor-Design) | 4-bit nano processor designed in VHDL | VHDL, Vivado |
 
