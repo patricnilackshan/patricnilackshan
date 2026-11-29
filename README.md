@@ -2,9 +2,9 @@
 
 # Hi, I'm Patric Nilackshan
 
-**Customer Success Engineer @ [WSO2](https://wso2.com) · Computer Science & Engineering, University of Moratuwa**
+**Customer Success Engineer @ [WSO2](https://wso2.com) · B.Sc. Eng. (Hons) Computer Science & Engineering (Cybersecurity), University of Moratuwa**
 
-I help enterprises run API management and identity platforms in production, and I build secure, full-stack software on the side.
+Software engineer with a security mindset. I help enterprises run API management and identity platforms in production, and I build secure, automated and maintainable software.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-patricnilackshan.github.io-0A0A0A?style=flat-square&logo=githubpages&logoColor=white)](https://patricnilackshan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-patricnilackshan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricnilackshan)
@@ -17,42 +17,54 @@ I help enterprises run API management and identity platforms in production, and 
 
 ## About Me
 
-- **Customer Success Engineer at WSO2.** I troubleshoot and resolve production issues for enterprise customers running WSO2 API Manager, Identity Server and Micro Integrator, including root-cause analysis, patches and version migrations.
-- **Previously Software Engineering Intern at WSO2, Digital Transformation team** (internal apps). I built and shipped features for the open-source [People Ops Suite](https://github.com/wso2/people-ops-suite), with **17 merged pull requests** on the Meet App: Salesforce-backed participant autocomplete, role-based access control, recording access management and backend refactors.
-- **Interests:** application security, identity & access management, distributed systems and developer tooling.
+- **Customer Success Engineer at WSO2.** I troubleshoot and resolve production issues for enterprise customers running WSO2 API Manager, Identity Server and Micro Integrator, from root-cause analysis to patches and version migrations.
+- **Security-focused engineer.** Cybersecurity stream at the University of Moratuwa (Dean's List), CVE remediation at H2O.ai, CTF finalist, and research on privacy-preserving biometrics.
+- **I like ownership:** questioning designs, weighing long-term relevance, and building for security and sustainability. I enjoy automation, API integration and open source.
 
 ## Experience
 
-| Role | Organization | Focus |
-|------|--------------|-------|
-| Customer Success Engineer | WSO2 | API Manager, Identity Server, Micro Integrator, enterprise support, migrations |
-| Software Engineering Intern, Digital Transformation | WSO2 | Internal apps with React, TypeScript, Ballerina and MySQL; Google Calendar and Salesforce integrations |
+| Role | Organization | Period | Highlights |
+|------|--------------|--------|------------|
+| **Customer Success Engineer** | WSO2 | Present | Production support, root-cause analysis and migrations for WSO2 API Manager, Identity Server and Micro Integrator |
+| **Intern: Privacy, Automation & Security** | H2O.ai | Nov 2025 – Jun 2026 | Built an automated pipeline that processes dataset-report emails, identifies and verifies PII, and generates reports. Fixed security vulnerabilities on the Driverless AI (DAI) CVE remediation team |
+| **Software Engineering Intern**, Digital Transformation | WSO2 | Jan – Jun 2025 | Built **MeetApp**, an internal Google Meet scheduler (Ballerina, React, MUI) with Google Calendar/Meet APIs, role-based access control, Apps Script automation and Salesforce integration. [**17 merged PRs**](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) to the open-source People Ops Suite |
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine) | Exchange order-matching engine with price-time priority and full/partial fills (LSEG workshop) | C++17 |
-| [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP) | Arbitrary-precision integer arithmetic library | C++ |
-| [CE-Free-Query-Optimization](https://github.com/patricnilackshan/CE-Free-Query-Optimization) | Database-internals research: query benchmarking and failure analysis | Python, PostgreSQL |
-| [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System) | Full-stack banking system with a normalized relational schema | React, Node.js, MySQL |
-| [WSO2 People Ops Suite: Meet App](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) | 17 merged PRs: Google Meet scheduling app for WSO2 (open source) | React, TypeScript, Ballerina |
-| [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Notebook toolkit to pull torrents, YouTube, M3U8 and direct links into cloud storage | Python, Jupyter |
-| [WhatsApp-Device-Activity-Tracker](https://github.com/patricnilackshan/WhatsApp-Device-Activity-Tracker) | Extended fork of an RTT side-channel research PoC: fixed multi-device counting and wrote a protocol deep-dive | TypeScript, Node.js |
-| [OWASP-Juice-Shop-Pentest-Report](https://github.com/patricnilackshan/OWASP-Juice-Shop-Pentest-Report) | Web application penetration-testing reports and findings | Security |
-| [Nanoprocessor-VHDL](https://github.com/patricnilackshan/Nanoprocessor-VHDL) | 4-bit nano processor designed in VHDL | VHDL, Vivado |
+| Project | What it is | Stack |
+|---------|------------|-------|
+| [**Order-Matching-Engine**](https://github.com/patricnilackshan/Order-Matching-Engine) | Exchange order-matching engine with per-instrument order books, price-time priority and full/partial fills (LSEG Flower Exchange workshop) | C++17, Make |
+| [**CE-Free-Query-Optimization**](https://github.com/patricnilackshan/CE-Free-Query-Optimization) | Database-internals research extending a cardinality-estimation-free query optimizer, benchmarked on JOB (IMDB) and TPC-DS | Python, PostgreSQL |
+| [**Banking-Management-System**](https://github.com/patricnilackshan/Banking-Management-System) | Team-built core banking system: normalized MySQL schema with stored procedures, triggers and events, plus a React/Node.js app | MySQL, React, Node.js |
+| [**BigNum-Arithmetic-CPP**](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP) | Arbitrary-precision integer library with modular arithmetic, fast exponentiation and Extended Euclid, aimed at cryptographic use | C++ |
+| [**UoM-DMS-Toolkit**](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Automation that pulls YouTube, torrent, M3U8 and direct downloads straight into university cloud storage via WebDAV, using Colab or GitHub Actions | Python, Jupyter, GitHub Actions |
+| [**OWASP-Juice-Shop-Pentest-Report**](https://github.com/patricnilackshan/OWASP-Juice-Shop-Pentest-Report) | Web application penetration test with findings and remediations | Burp Suite, Security |
+| [**WhatsApp-Device-Activity-Tracker**](https://github.com/patricnilackshan/WhatsApp-Device-Activity-Tracker) | Extended a side-channel research PoC: fixed multi-device counting and wrote a protocol deep-dive | TypeScript, Node.js |
+| [**Nanoprocessor-VHDL**](https://github.com/patricnilackshan/Nanoprocessor-VHDL) | 4-bit processor (adder/subtractor, register bank, program counter, ROM, instruction decoder) with testbenches, built for a Basys 3 FPGA | VHDL, Vivado |
+| [**Linux-Dev-Tweaks**](https://github.com/patricnilackshan/Linux-Dev-Tweaks) | Fedora and Ubuntu developer tooling, including signed NVIDIA drivers with Secure Boot | Shell, Python |
+
+**Research (in progress):** *EyeKnowYouTooSecurely*, a privacy-preserving eye-movement biometric authentication system that uses adversarial training to suppress demographic leakage from embeddings (PyTorch).
+
+## Achievements
+
+- 🎓 **Dean's List**, Semester 6, University of Moratuwa
+- 🥉 **SLIIT Bashaway 2025**, 2nd Runner-Up
+- 🚩 **CodeQuest: Vault Edition** (CTF hackathon), Finalist
+- 🛡️ **Cyber Zee 2025**, Finalist
+- 🥈 **All Island Mathematics Competition 2019**, Silver Medal
+
+**Certifications:** Student SOC Program Foundations (Microsoft) · Python, Intro to Machine Learning, Intro to Programming (Kaggle)
 
 ## Tech Stack
 
-**Languages:** Java · Python · TypeScript · JavaScript · C/C++ · Go · Ballerina · SQL<br/>
-**Frontend:** React · Redux · Vite · Tailwind CSS · Material UI · Flutter · React Native<br/>
-**Backend:** Node.js · Express · Spring Boot · GraphQL · Socket.IO · REST<br/>
-**Data:** MySQL · PostgreSQL · MongoDB<br/>
-**Platform & DevOps:** Linux · Docker · Nginx · Git · GitHub Actions<br/>
-**Identity & Security:** WSO2 Identity Server · Asgardeo · OAuth 2.0 / OIDC · JWT · Burp Suite · Nmap · Wireshark · Metasploit
+**Languages:** Python · Java · JavaScript / TypeScript · C++ · Ballerina · Go · Shell · SQL<br/>
+**Frameworks:** React · Node.js / Express · Spring Boot · GraphQL · PyTorch · Flutter<br/>
+**Data:** MySQL · PostgreSQL · MongoDB · Redis<br/>
+**Platform & DevOps:** Linux · Docker · Kubernetes · Jenkins · AWS · GitHub Actions · n8n<br/>
+**Identity & Security:** WSO2 API Manager · WSO2 Identity Server · OAuth 2.0 / OIDC · Burp Suite · Wireshark · Metasploit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,go,react,redux,nodejs,express,spring,graphql,mysql,postgres,mongodb,docker,nginx,linux,git&perline=10" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,go,bash,react,nodejs,express,spring,graphql,pytorch,flutter,mysql,postgres,mongodb,redis,docker,kubernetes,jenkins,aws,linux,git&perline=12" alt="Tech stack icons" />
 </p>
 
 ## GitHub Stats
