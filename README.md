@@ -32,15 +32,15 @@ I help enterprises run API management and identity platforms in production, and 
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine) | Exchange order-matching engine with price-time priority and full/partial fills (LSEG workshop) | C++17 |
-| [BigNum-Arithmetic-Library](https://github.com/patricnilackshan/BigNum-Arithmetic-Library) | Arbitrary-precision integer arithmetic library | C++ |
-| [DB-Internal-Sem8-Project](https://github.com/patricnilackshan/DB-Internal-Sem8-Project) | Database-internals research: query benchmarking and failure analysis | Python, PostgreSQL |
-| [Banking-DBMS-System](https://github.com/patricnilackshan/Banking-DBMS-System) | Full-stack banking system with a normalized relational schema | React, Node.js, MySQL |
+| [order-matching-engine](https://github.com/patricnilackshan/order-matching-engine) | Exchange order-matching engine with price-time priority and full/partial fills (LSEG workshop) | C++17 |
+| [bignum-arithmetic-cpp](https://github.com/patricnilackshan/bignum-arithmetic-cpp) | Arbitrary-precision integer arithmetic library | C++ |
+| [ce-free-query-optimization](https://github.com/patricnilackshan/ce-free-query-optimization) | Database-internals research: query benchmarking and failure analysis | Python, PostgreSQL |
+| [banking-management-system](https://github.com/patricnilackshan/banking-management-system) | Full-stack banking system with a normalized relational schema | React, Node.js, MySQL |
 | [WSO2 People Ops Suite: Meet App](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) | 17 merged PRs: Google Meet scheduling app for WSO2 (open source) | React, TypeScript, Ballerina |
-| [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Notebook toolkit to pull torrents, YouTube, M3U8 and direct links into cloud storage | Python, Jupyter |
+| [uom-dms-toolkit](https://github.com/patricnilackshan/uom-dms-toolkit) | Notebook toolkit to pull torrents, YouTube, M3U8 and direct links into cloud storage | Python, Jupyter |
 | [whatsapp-device-activity-tracker](https://github.com/patricnilackshan/whatsapp-device-activity-tracker) | Extended fork of an RTT side-channel research PoC: fixed multi-device counting and wrote a protocol deep-dive | TypeScript, Node.js |
-| [OWASP-JuiceShop-Reports](https://github.com/patricnilackshan/OWASP-JuiceShop-Reports) | Web application penetration-testing reports and findings | Security |
-| [Nano-Processor-Design](https://github.com/patricnilackshan/Nano-Processor-Design) | 4-bit nano processor designed in VHDL | VHDL, Vivado |
+| [owasp-juice-shop-pentest-report](https://github.com/patricnilackshan/owasp-juice-shop-pentest-report) | Web application penetration-testing reports and findings | Security |
+| [nanoprocessor-vhdl](https://github.com/patricnilackshan/nanoprocessor-vhdl) | 4-bit nano processor designed in VHDL | VHDL, Vivado |
 
 ## Tech Stack
 
