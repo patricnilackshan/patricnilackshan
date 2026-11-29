@@ -2,7 +2,7 @@
 
 # Hi, I'm Patric Nilackshan
 
-**Customer Success Engineer @ [WSO2](https://wso2.com) · B.Sc. Eng. (Hons) Computer Science & Engineering (Cybersecurity), University of Moratuwa**
+**Customer Success Engineer @ [WSO2](https://wso2.com) · B.Sc. Eng. (Hons) Computer Science & Engineering (Cybersecurity), [University of Moratuwa](https://cse.mrt.ac.lk/)**
 
 Software engineer with a security mindset. I help enterprises run API management and identity platforms in production, and I build secure, automated and maintainable software.
 
