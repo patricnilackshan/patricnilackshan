@@ -27,7 +27,7 @@ Software engineer with a security mindset. I help enterprises run API management
 |------|--------------|--------|------------|
 | **Customer Success Engineer** | WSO2 | Present | Production support, root-cause analysis and migrations for WSO2 API Manager, Identity Server and Micro Integrator |
 | **Intern: Privacy, Automation & Security** | H2O.ai | Nov 2025 – Jun 2026 | Built an automated pipeline that processes dataset-report emails, identifies and verifies PII, and generates reports. Fixed security vulnerabilities on the Driverless AI (DAI) CVE remediation team |
-| **Software Engineering Intern**, Digital Transformation | WSO2 | Jan – Jun 2025 | Built **MeetApp**, an internal Google Meet scheduler (Ballerina, React, MUI) with Google Calendar/Meet APIs, role-based access control, Apps Script automation and Salesforce integration. [**17 merged PRs**](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) to the open-source People Ops Suite |
+| **Software Engineering Intern**, Digital Transformation | WSO2 | Jan – Jun 2025 | Built **MeetApp**, an internal Google Meet scheduler (Ballerina, React, MUI) with Google Calendar/Meet APIs, role-based access control, Apps Script automation and Salesforce integration. Open-source contributor to the [WSO2 People Ops Suite](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) |
 
 ## Featured Projects
 
