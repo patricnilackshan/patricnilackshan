@@ -23,7 +23,7 @@ I work with enterprise teams running WSO2 API Manager, Identity Server and Micro
 - [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System): team project with a MySQL core and React/Node.js app
 - [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP): arbitrary-precision integer arithmetic (C++)
 - [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit): download automation for university cloud storage (Python, GitHub Actions)
-- [OWASP-Juice-Shop-Pentest-Report](https://github.com/patricnilackshan/OWASP-Juice-Shop-Pentest-Report): web application security assessment
+- [Linux-Dev-Tweaks](https://github.com/patricnilackshan/Linux-Dev-Tweaks): setup scripts and guides for Fedora and Ubuntu, including NVIDIA drivers with Secure Boot (Shell, Python)
 
 ### Tools
 
