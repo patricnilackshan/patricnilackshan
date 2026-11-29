@@ -1,61 +1,68 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%E2%9C%A8+Hello+there!+%F0%9F%91%8B;%F0%9F%A4%93+I%E2%80%99m+Patric+Nilackshan!;%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB+Aspiring+CS+Engineer;%F0%9F%94%90+Cybersecurity+Professional;%F0%9F%9A%80+Web+App+Developer;%F0%9F%8E%AE+Gamer+%7C+Tinkerer+%F0%9F%94%A7" />
-</h1>
+<div align="center">
 
-<h1>
-  <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=patricnilackshan.patricnilackshan" />
-  <img align="center" src="https://raw.githubusercontent.com/patricnilackshan/patricnilackshan/main/images/CoverPhoto.gif" width="2500" height="400"></img>
-</h1>
+# Hi, I'm Patric Nilackshan
+
+**Customer Success Engineer @ [WSO2](https://wso2.com) · Computer Science & Engineering, University of Moratuwa**
+
+I help enterprises run API management and identity platforms in production, and I build secure, full-stack software on the side.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-patricnilackshan.github.io-0A0A0A?style=flat-square&logo=githubpages&logoColor=white)](https://patricnilackshan.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-patricnilackshan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricnilackshan)
+[![Email](https://img.shields.io/badge/Email-pnilackshan%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pnilackshan@gmail.com)
+![Location](https://img.shields.io/badge/Based_in-Sri_Lanka-555555?style=flat-square)
+
+</div>
+
+---
+
+## About Me
+
+- **Customer Success Engineer at WSO2.** I troubleshoot and resolve production issues for enterprise customers running WSO2 API Manager, Identity Server and Micro Integrator, including root-cause analysis, patches and version migrations.
+- **Previously Software Engineering Intern at WSO2, Digital Transformation team** (internal apps). I built and shipped features for the open-source [People Ops Suite](https://github.com/wso2/people-ops-suite), with **17 merged pull requests** on the Meet App: Salesforce-backed participant autocomplete, role-based access control, recording access management and backend refactors.
+- **Interests:** application security, identity & access management, distributed systems and developer tooling.
+
+## Experience
+
+| Role | Organization | Focus |
+|------|--------------|-------|
+| Customer Success Engineer | WSO2 | API Manager, Identity Server, Micro Integrator, enterprise support, migrations |
+| Software Engineering Intern, Digital Transformation | WSO2 | Internal apps with React, TypeScript, Ballerina and MySQL; Google Calendar and Salesforce integrations |
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine) | Exchange order-matching engine with price-time priority and full/partial fills (LSEG workshop) | C++17 |
+| [BigNum-Arithmetic-Library](https://github.com/patricnilackshan/BigNum-Arithmetic-Library) | Arbitrary-precision integer arithmetic library | C++ |
+| [DB-Internal-Sem8-Project](https://github.com/patricnilackshan/DB-Internal-Sem8-Project) | Database-internals research: query benchmarking and failure analysis | Python, PostgreSQL |
+| [Banking-DBMS-System](https://github.com/patricnilackshan/Banking-DBMS-System) | Full-stack banking system with a normalized relational schema | React, Node.js, MySQL |
+| [WSO2 People Ops Suite: Meet App](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged) | 17 merged PRs: Google Meet scheduling app for WSO2 (open source) | React, TypeScript, Ballerina |
+| [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Notebook toolkit to pull torrents, YouTube, M3U8 and direct links into cloud storage | Python, Jupyter |
+| [OWASP-JuiceShop-Reports](https://github.com/patricnilackshan/OWASP-JuiceShop-Reports) | Web application penetration-testing reports and findings | Security |
+| [Nano-Processor-Design](https://github.com/patricnilackshan/Nano-Processor-Design) | 4-bit nano processor designed in VHDL | VHDL, Vivado |
+
+## Tech Stack
+
+**Languages:** Java · Python · TypeScript · JavaScript · C/C++ · Go · Ballerina · SQL<br/>
+**Frontend:** React · Redux · Vite · Tailwind CSS · Material UI · Flutter · React Native<br/>
+**Backend:** Node.js · Express · Spring Boot · GraphQL · Socket.IO · REST<br/>
+**Data:** MySQL · PostgreSQL · MongoDB<br/>
+**Platform & DevOps:** Linux · Docker · Nginx · Git · GitHub Actions<br/>
+**Identity & Security:** WSO2 Identity Server · Asgardeo · OAuth 2.0 / OIDC · JWT · Burp Suite · Nmap · Wireshark · Metasploit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,go,react,redux,nodejs,express,spring,graphql,mysql,postgres,mongodb,docker,nginx,linux,git&perline=10" alt="Tech stack icons" />
+</p>
+
+## GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=patricnilackshan&count_private=true&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=patricnilackshan&layout=compact&hide=HTML,CSS,SCSS,Tcl&langs_count=8&hide_border=true" alt="Top languages" />
+</p>
+
+---
 
 <div align="center">
-  <h1 style="border-bottom: none;">A passionate CS Engineer from Sri Lanka 🇱🇰</h1>  
-  <h3 style="border-bottom: none;">🛠️ Skilled in Python, Java, Ballerina, Node.js, C/C++ and Go</h3>
-  <h3 style="border-bottom: none;">👀 Experienced in Wireshark, Nmap, Burp Suite, Bettercap, Metasploit and reverse engineering</h3>
-  <h3 style="border-bottom: none;">💻 Hands-on with Linux environments, Docker, Nginx, Git, and cloud-based security practices</h3>
-  <h3 style="border-bottom: none;">🎮 Interested in technology, gaming, and exploring vulnerabilities</h3>
-  <br/>
+<sub>Open to conversations about security engineering, identity & access management, and backend roles.</sub>
 </div>
-
-<hr/>
-<div align="center"> 
-  <h3 style="border-bottom: none;">Connect with me</h3>
-  <a href="mailto:pnilackshan@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/patricnilackshan" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://facebook.com/patricnilackshan" target="_blank">
-     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank" />  
-  </a>
-  <br/>
-  <br/>
-</div>
-
-<hr/>
-<div align="center"> 
-  <h3 style="border-bottom: none;">⚒️ Languages and Tools ⚒️</h3>
-  <img src="https://skillicons.dev/icons?i=anaconda,c,cpp,css,docker,express,git,github,go,html,javascript,java,kali" />
-  <img src="https://skillicons.dev/icons?i=markdown,mysql,nodejs,php,python,ps,postman,react,stackoverflow,tailwind,vite,vscode,windows" />
-  <br/>
-  <br/>
-</div>
-
-<hr/>
-<div align="center"> 
-  <h3 style="border-bottom: none;">⚡ Stats ⚡</h3>
-  <img  width=400 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=patricnilackshan&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <br/>
-  <img width=400 src="https://github-readme-stats-salesp07.vercel.app/api?username=patricnilackshan&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=400 src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=patricnilackshan&hide=HTML&langs_count=10&layout=compact&card_width=350&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5" alt="top langs" />
-</div>
-
-<hr/>
-<div align="center">
-  <h3 style="border-bottom: none;">🔮 Fun Fact 🔮</h3>
-  <h3>✨ Knowing Code is GOOD ✨</h3>
-  <h3>⚠️ Knowing Error is IMPORTANT ⚠️</h3>
-  <br/>
-</div>
-<hr/>
