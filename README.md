@@ -8,9 +8,9 @@ I work with enterprise teams running WSO2 API Manager, Identity Server and Micro
 
 ### Experience
 
-- **Customer Success Engineer**, WSO2 (present)
-- **Intern, Privacy, Automation & Security**, H2O.ai (Nov 2025 – Jun 2026): PII detection automation and CVE remediation for Driverless AI
-- **Software Engineering Intern**, WSO2 (Jan – Jun 2025): built an internal meeting scheduler with Ballerina and React; contributed to the open-source [People Ops Suite](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged)
+- **Customer Success Engineer** at WSO2, present
+- **Privacy, Automation and Security Intern** at H2O.ai, Nov 2025 to Jun 2026. Built PII detection automation and worked on CVE remediation for Driverless AI.
+- **Software Engineering Intern** at WSO2, Jan 2025 to Jun 2025. Built an internal meeting scheduler with Ballerina and React and contributed to the open-source [People Ops Suite](https://github.com/wso2/people-ops-suite/pulls?q=is%3Apr+author%3Apatricnilackshan+is%3Amerged).
 
 ### Research
 
@@ -18,12 +18,14 @@ I work with enterprise teams running WSO2 API Manager, Identity Server and Micro
 
 ### Selected Projects
 
-- [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine): order book matching with price-time priority (C++17)
-- [CE-Free-Query-Optimization](https://github.com/patricnilackshan/CE-Free-Query-Optimization): query optimizer research on JOB and TPC-DS (Python, PostgreSQL)
-- [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System): team project with a MySQL core and React/Node.js app
-- [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP): arbitrary-precision integer arithmetic (C++)
-- [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit): download automation for university cloud storage (Python, GitHub Actions)
-- [Linux-Dev-Tweaks](https://github.com/patricnilackshan/Linux-Dev-Tweaks): setup scripts and guides for Fedora and Ubuntu, including NVIDIA drivers with Secure Boot (Shell, Python)
+| Project | About |
+|---|---|
+| [Order-Matching-Engine](https://github.com/patricnilackshan/Order-Matching-Engine) | Order book matching with price-time priority in C++17 |
+| [CE-Free-Query-Optimization](https://github.com/patricnilackshan/CE-Free-Query-Optimization) | Query optimizer research on JOB and TPC-DS with Python and PostgreSQL |
+| [Banking-Management-System](https://github.com/patricnilackshan/Banking-Management-System) | Team project with a MySQL core and a React and Node.js app |
+| [BigNum-Arithmetic-CPP](https://github.com/patricnilackshan/BigNum-Arithmetic-CPP) | Arbitrary-precision integer arithmetic in C++ |
+| [UoM-DMS-Toolkit](https://github.com/patricnilackshan/UoM-DMS-Toolkit) | Download automation for university cloud storage with Python and GitHub Actions |
+| [Linux-Dev-Tweaks](https://github.com/patricnilackshan/Linux-Dev-Tweaks) | Setup scripts and guides for Fedora and Ubuntu, including NVIDIA drivers with Secure Boot |
 
 ### Tools
 
