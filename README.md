@@ -4,7 +4,7 @@ Customer Success Engineer at [WSO2](https://wso2.com) · B.Sc. Eng. (Hons) Compu
 
 I work with enterprise teams running WSO2 API Manager, Identity Server and Micro Integrator, and I'm interested in security, identity and backend systems.
 
-[Portfolio](https://patricnilackshan.github.io) · [LinkedIn](https://linkedin.com/in/patricnilackshan) · [Email](mailto:pnilackshan@gmail.com)
+[Portfolio](https://patricnilackshan.github.io) · [LinkedIn](https://linkedin.com/in/patricnilackshan) · [Email](mailto:nilackshanp@gmail.com)
 
 ### Experience
 
